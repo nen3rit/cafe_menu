@@ -1,16 +1,37 @@
+
+
+body {
+   background-image: url(https://cdn.freecodecamp.org/curriculum/css-cafe/beans.jpg);
+   font-family: sans-serif;
+}
+
  h1, h2, p {
             text-align: center;
         }
 
-body {
-   background-image: url(https://cdn.freecodecamp.org/curriculum/css-cafe/beans.jpg);
+h1, h2 {
+   font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
 }
 
-#menu {
+.established {
+    font-style: italic;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 30px;
+}
+.menu {
     width: 80%; 
     background-color: burlywood;
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.5);
     margin-left: auto;
     margin-right: auto;
+    padding: 20px;
+    max-width: 500px;
 }
 
 .flavor {
@@ -26,3 +47,8 @@ body {
 .item p {
     display: inline-block;
 }
+
+.address a{
+    text-decoration: none;
+    color: whitesmoke;
+ }
